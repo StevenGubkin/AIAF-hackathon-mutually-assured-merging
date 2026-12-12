@@ -16,6 +16,8 @@ lam = 1 (slope +59 per unit lam, permutation p = 0.0004 over games, excluding la
 mostly "it comes back into me", judged against their own score rather than the gap. Details, controls and limitations:
 `writeup/writeup.md`.
 
+**Browse every game online:** [game explorer](https://stevengubkin.github.io/AIAF-hackathon-mutually-assured-construction/site/), with each decision and the agents' full reasoning.
+
 ## Contents
 
 | Path | What |
@@ -84,7 +86,8 @@ Games are written to `results/games/<grid>/` (git-ignored); the published record
   `python analysis/rationale_coding/analyze.py`. Hand-coding check: `make_handcode.py <dir>`, `analyze_handcode.py`.
 - Deck figures: `python presentation/make_figs.py`.
 
-**6. Game explorer.** `python3 site/build_index.py` rebuilds `site/index.json`. The page loads each game's record from
+**6. Game explorer.** Live at https://stevengubkin.github.io/AIAF-hackathon-mutually-assured-construction/site/
+(GitHub Pages, published from `main`). To run it locally: `python3 site/build_index.py` rebuilds `site/index.json`. The page loads each game's record from
 `experiments/`, so serve the repo root (`python3 -m http.server`) and open `http://localhost:8000/site/`.
 
 ## Credits
